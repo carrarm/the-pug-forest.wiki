@@ -1,3 +1,4 @@
+
 # **The Pug Forest – Game Design Document (GDD)**
 
 ## **1. Game Overview**
@@ -100,25 +101,61 @@ Cost scaling uses: **base_cost × 3^(owned)**
 
 ## **7. Prestige System**
 
-Prestige resets progress but awards permanent bonuses.
+Prestige represents releasing all accumulated pugs back into the forest, allowing its magic to grow stronger with each rebirth.
 
-### **Prestige Levels:**
+### Core concepts
 
-1. **Pug Essence**
+ Prestige becomes available one the player reaches a significant progression milestone, such as:
+* Unlocking the Portal to the Deep Forest (first prestige only).
+* Reaching a defined lifetime pug threshold (increases after each prestige level).
 
-* Requirement: 1 billion lifetime pugs
-* Bonus: +5% global production
+When prestige happens, the player:
+* **Loses** the current pug count, all production tiers, all upgrade levels, the tier unlock progression.
+* **Keeps** the unspent Forest Essence (prestige currency), all prestige upgrades, achievements, cosmetic unlocks, lore progress.
 
-2. **Spirit of the Elder Pug**
+### Prestige Currency: Forest Essence
 
-* Requirement: 10 billion lifetime pugs
-* Bonus: +25% global
+Forest Essence is awarded based on **lifetime pugs collected during the run** being prestiged.
 
-3. **Pug Realm Ascension**
+Formula: **Forest Essence = floor( (LifetimePugs / 1,000,000) ^ 0.5 )**
 
-* Requirement: 100 billion lifetime pugs
-* Bonus: Start each run with 1 Elder Tree of Pugs
+**Design intent:**
+* First prestige yields ~1-5 Essence
+* Large runs are strongly awarded
+* Discourages frequent "micro-prestiges"
+* Encourages pushing deeper each run
 
+
+### Prestige Upgrades: Forest Blessings
+
+Prestige upgrades are **permanent**, stack across runs, and are purchased using Forest Essence.
+
+There are **few upgrades**, each with multiple levels.
+
+1. **Ancient Roots**
+> Pugs retain knowledge from past lives.
+* Effect: +5% global pug production per level    
+* Max Level: 10
+
+2. **Eternal Ember**
+> The forest rekindles faster after rebirth.
+* Effect: Faster early-game scaling (e.g. increased starting production, faster early unlocks)  
+* Max Level: 5
+
+3. **Echoes of the Past**
+> Fragments of previous journeys remain.
+* Effect: Start runs with partial upgrades unlocked  
+* Max Level: 3
+
+4. **Timeless Pathways**
+> Old routes through the forest open sooner.
+* Effect: Production tiers unlock earlier
+* Max Level: 5
+
+5. **Pug Legacy**
+> Prestige bonuses themselves grow stronger.
+* Effect: +10% effectiveness to all other prestige upgrades per level
+* Max Level: 5
 ---
 
 ## **8. Achievements**
