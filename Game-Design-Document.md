@@ -64,7 +64,7 @@ The Pug Forest is a magical, ever-expanding forest filled with infinite adorable
 ## **5. Production Tiers (Passive Generators)**
 
 Cost scaling uses:
-**Next Cost = base_cost × 1.15^(owned)**
+**Next Cost = base_cost × 1.07^(owned)**
 
 | Tier | Name                      | Base Cost  | Production/sec |
 |------|---------------------------|------------|----------------|
@@ -84,7 +84,7 @@ Cost scaling uses:
 ## **6. Upgrades**
 
 Upgrades multiply production of specific tiers.
-Cost scaling uses: **base_cost × 4^(upgrade_level)**
+Cost scaling uses: **base_cost × 3^(owned)**
 
 | Upgrade                  | Affects                   | Base Cost   | Effect    |
 |--------------------------|---------------------------|-------------|-----------|
