@@ -68,8 +68,8 @@ Cost scaling uses:
 
 | Tier | Name                      | Base Cost  | Production/sec |
 |------|---------------------------|------------|----------------|
-| 1    | Neighborhood Kids         | 10         | 0.1            |
-| 2    | Bike Cart                 | 75         | 1              |
+| 1    | Neighborhood Kids         | 10         | 0.5            |
+| 2    | Bike Cart                 | 75         | 2              |
 | 3    | Pug Whisperer             | 500        | 8              |
 | 4    | Forest Scout Hut          | 3,000      | 50             |
 | 5    | Pug Rescue Wagon          | 15,000     | 200            |
@@ -86,14 +86,15 @@ Cost scaling uses:
 Upgrades multiply production of specific tiers.
 Cost scaling uses: **base_cost × 4^(upgrade_level)**
 
-| Upgrade                  | Affects   | Base Cost  | Effect        |
-|--------------------------|-----------|------------|---------------|
-| Traveler's Aura          | Click     | 250        | ×2 production |
-| Bark of Resonance        | Tiers 1–2 | 900        | ×2            |
-| Whisperer’s Charm        | Tier 3    | 2,000      | ×2            |
-| Lantern Glow Enhancement | Tier 6    | 30,000     | ×2            |
-| Guild Master Training    | Tier 7    | 300,000    | ×2            |
-| Portal Stabilizer        | Tier 8    | 4,000,,000 | ×2            |
+| Upgrade                  | Affects                   | Base Cost   | Effect    |
+|--------------------------|---------------------------|-------------|-----------|
+| Traveler's Aura          | Click                     | 300         | ×2        |
+| Bark of Resonance        | Neighborood Kids          | 1000        | ×2        |
+| Grip of Gatherers        | Bike Cart                 | 5000        | ×2        |
+| Whisperer’s Charm        | Pug Whisperer             | 10,000      | ×2        |
+| Lantern Glow Enhancement | Enchanted Lantern         | 25,000      | ×2        |
+| Guild Master Training    | Forest Rangers Guild      | 50,000      | ×2        |
+| Portal Stabilizer        | Portal to the Deep Forest | 100,000     | ×2        |
 
 ---
 
